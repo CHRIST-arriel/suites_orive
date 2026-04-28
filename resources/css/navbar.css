@@ -1,0 +1,95 @@
+.navbar {
+    width: 100%;
+    z-index: 50;
+    background-color: #ffffff;
+    box-shadow: #5252520e 10px 10px 100px 1px;
+    position: sticky;
+    top: 0;
+    
+}
+
+.navbar-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0.1rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar-logo-link {
+    letter-spacing: 0.15em;
+    font-family: 'Lora', serif;
+    color: #f7a404;
+    text-decoration: none;
+}
+
+.navbar-links {
+    display: none;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+@media (min-width: 768px) {
+    .navbar-links {
+        display: flex;
+    }
+}
+
+.navbar-link {
+    font-size: 0.975rem;
+    letter-spacing: 0.15em;
+    color: #525151;
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-weight: 600;
+    position: relative;
+    display: inline-block;
+    padding-bottom: 4px;
+}
+
+.navbar-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--blue, #03508a); /* Assuming blue underline is preferred, or gold #f7a404 */
+    transition: width 0.3s ease;
+}
+
+.navbar-link:hover,
+.navbar-link.active {
+    color: #000000;
+}
+
+.navbar-link:hover::after,
+.navbar-link.active::after {
+    width: 100%;
+}
+
+.navbar-btn {
+    display: none;
+    font-size: 0.875rem;
+    letter-spacing: 0.15em;
+    padding: 0.5rem 1.25rem;
+    color: #ffffff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    background-color: #03508a;
+    
+}
+
+
+
+@media (min-width: 768px) {
+    .navbar-btn {
+        display: block;
+    }
+}
+
+
